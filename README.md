@@ -26,8 +26,8 @@
 <p align="center">
   <img
     height="280em"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Randaadad&theme=tokyonight"
-    alt="Randaadad's Activity Graph"
+    src="https://github-readme-stats.vercel.app/api?username=Randaadad&show_icons=true&theme=tokyonight"
+    alt="Randaadad's GitHub Stats"
   />
 </p>
 
