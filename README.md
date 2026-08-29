@@ -21,17 +21,6 @@
 - Web Development
 - AI/ML Researc
 
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img
-    height="280em"
-    src="https://github-readme-stats.vercel.app/api?username=Randaadad&show_icons=true&theme=tokyonight"
-    alt="Randaadad's GitHub Stats"
-  />
-</p>
-
-
 ## 🛠️ Languages & Tools
 
 <h3 align="center">Programming Languages</h3>
