@@ -24,7 +24,11 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=Randaadad&theme=tokyonight&radius=10" alt="Randaadad's Activity Graph" />
+  <img
+    height="280em"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Randaadad&theme=tokyo-night&hide_border=true&radius=10"
+    alt="Randaadad's Activity Graph"
+  />
 </p>
 
 
