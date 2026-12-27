@@ -146,12 +146,7 @@ I enjoy learning new technologies and turning ideas into practical projects, mos
 ## 05 · GitHub analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Randaadad&show_icons=true&bg_color=0d0a1a&title_color=c4a7ff&text_color=d8d4e8&icon_color=7dd3e8&ring_color=f0a6ca&border_color=2b1d52" alt="Randa's GitHub statistics" />
   <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Randaadad&layout=compact&langs_count=8&bg_color=0d0a1a&title_color=c4a7ff&text_color=d8d4e8&border_color=2b1d52" alt="Randa's most used languages" />
-</p>
-
-<p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=Randaadad&background=0D0A1A&border=2B1D52&stroke=2B1D52&ring=C4A7FF&fire=F0A6CA&currStreakNum=D8D4E8&sideNums=D8D4E8&currStreakLabel=C4A7FF&sideLabels=C4A7FF&dates=7DD3E8" alt="Randa's contribution streak" />
 </p>
 
 <p align="center">
@@ -178,4 +173,3 @@ I enjoy learning new technologies and turning ideas into practical projects, mos
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Randaadad&label=Visitors&color=7c5cc4&style=flat-square" alt="Profile view counter" />
 </p>
-
