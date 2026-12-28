@@ -149,12 +149,6 @@ I enjoy learning new technologies and turning ideas into practical projects, mos
   <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Randaadad&layout=compact&langs_count=8&bg_color=0d0a1a&title_color=c4a7ff&text_color=d8d4e8&border_color=2b1d52" alt="Randa's most used languages" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Randaadad&bg_color=0d0a1a&color=d8d4e8&line=c4a7ff&point=f0a6ca&area=true&area_color=7c5cc4&hide_border=true" alt="Randa's contribution activity graph" />
-</p>
-
-<br />
-
 ## 06 · Connect with me
 
 <p align="center">I'm open to learning opportunities, internships and interesting projects.</p>
